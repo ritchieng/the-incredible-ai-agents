@@ -124,6 +124,7 @@ Created this to curate resources across the whole lifecycle of building, deployi
 
 ### Agent Evaluation Frameworks
 - [AgentBench](https://github.com/THUDM/AgentBench) - Evaluating LLMs as agents
+- [ClawBench](https://github.com/TIGER-AI-Lab/ClawBench) - Docker-isolated benchmark for web agents on 283 real-world online tasks, with five-layer interaction traces
 - [SWE-bench](https://github.com/princeton-nlp/SWE-bench) - Software engineering evaluation
 - [HumanEval](https://github.com/openai/human-eval) - Code generation evaluation
 
