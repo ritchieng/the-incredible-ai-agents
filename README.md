@@ -131,6 +131,7 @@ Created this to curate resources across the whole lifecycle of building, deployi
 - [LangSmith](https://docs.smith.langchain.com/) - Testing and evaluation platform
 - [Promptfoo](https://github.com/promptfoo/promptfoo) - Test and evaluate LLM outputs
 - [DeepEval](https://github.com/confident-ai/deepeval) - LLM evaluation framework
+- [Agent QA](https://github.com/vostride/agent-qa) - Run natural-language regression tests for AI agents across browser and mobile workflows
 
 ### Benchmarks & Datasets
 - [HELM](https://github.com/stanford-crfm/helm) - Holistic evaluation of language models
