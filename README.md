@@ -89,6 +89,7 @@ Created this to curate resources across the whole lifecycle of building, deployi
 - [Zep](https://github.com/getzep/zep) - Long-term memory for AI assistants
 - [Mem0](https://github.com/mem0ai/mem0) - Universal memory layer for AI Agents
 - [Graphiti](https://github.com/getzep/graphiti) - Build Real-Time Knowledge Graphs for AI Agents
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### Voice & Realtime Agents
 - [LiveKit Agents](https://github.com/livekit/agents) - Powerful framework for building realtime voice AI agents
